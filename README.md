@@ -4,8 +4,6 @@ Find the decisions your team keeps re-making, and put a person-hours price on it
 
 ![Timeline of three decisions, each marked by a square, with orange circles for every later meeting that re-opened it, labelled with re-opening counts and person-hours.](assets/sample_output.png)
 
-![Social card for decision-relitigation-detector: timeline of re-opened decisions with the measured result of 8 of 9 planted re-openings found.](assets/linkedin_card.png)
-
 ## Problem
 - A decision is recorded, then quietly reopened in later meetings because the rationale was lost or someone never accepted it.
 - Action-item trackers miss this: the decision looks closed while the same debate keeps filling the calendar.
