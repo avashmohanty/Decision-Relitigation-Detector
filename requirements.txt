@@ -1,0 +1,2 @@
+matplotlib>=3.7   # optional: only for timeline.png
+pytest>=7         # dev
