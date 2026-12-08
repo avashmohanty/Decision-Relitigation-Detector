@@ -1,0 +1,16 @@
+{
+  "note": "Planted ground truth for the synthetic sample notes.",
+  "reopening_events": [
+    {"decision": "D1", "meeting_date": "2026-01-28"},
+    {"decision": "D1", "meeting_date": "2026-02-11"},
+    {"decision": "D1", "meeting_date": "2026-03-04"},
+    {"decision": "D2", "meeting_date": "2026-02-04"},
+    {"decision": "D2", "meeting_date": "2026-02-18"},
+    {"decision": "D3", "meeting_date": "2026-02-25"},
+    {"decision": "D3", "meeting_date": "2026-03-11"},
+    {"decision": "D3", "meeting_date": "2026-03-25"},
+    {"decision": "D6", "meeting_date": "2026-03-11"}
+  ],
+  "flagged_decisions": ["D1", "D2", "D3"],
+  "legit_revisits_excluded": [{"decision": "D3", "meeting_date": "2026-03-18"}]
+}
